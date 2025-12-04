@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>  
+    body {
+      margin: 0;
+    }
+    /* 图片容器：用于定位文字 */
+    .img-container {
+      position: relative; /* 作为文字绝对定位的参考 */
+      display: inline-block; /* 宽度自适应图片 */
+    }
+    /* 图片样式（可选，保持原有样式） */
+    .img-container img {
+       display;/* 去除图片底部间隙 */
+    }
+    /* 叠加文字的样式 */
+    .img-text {
+      position: absolute; /* 绝对定位，叠加在图片上 */
+      top: 20px; /* 距离图片顶部的距离，可调整 */
+      left: 260px; /* 距离图片左侧的距离，可调整 */
+      color: white; /* 文字颜色，可根据图片底色调整 */
+      font-size: 60px; /* 文字大小 */
+      font-weight: bold; /* 文字加粗 */
+      text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8); /* 文字阴影，增强可读性 */
+    }
+    .img-text-1 {
+      position: absolute; /* 绝对定位，叠加在图片上 */
+      top: 150px; /* 距离图片顶部的距离，可调整 */
+      left: 410px; /* 距离图片左侧的距离，可调整 */
+      color: white; /* 文字颜色，可根据图片底色调整 */
+      font-size: 28px; /* 文字大小 */
+      font-weight: bold; /* 文字加粗 */
+      text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8); /* 文字阴影，增强可读性 */
+    }
+    .img-text-2 {
+      position: absolute; /* 绝对定位，叠加在图片上 */
+      top: 280px; /* 距离图片顶部的距离，可调整 */
+      left: 410px; /* 距离图片左侧的距离，可调整 */
+      color: white; /* 文字颜色，可根据图片底色调整 */
+      font-size: 28px; /* 文字大小 */
+      font-weight: bold; /* 文字加粗 */
+      text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8); /* 文字阴影，增强可读性 */
+    }
+    .img-text-3 {
+      position: absolute; /* 绝对定位，叠加在图片上 */
+      top: 410px; /* 距离图片顶部的距离，可调整 */
+      left: 410px; /* 距离图片左侧的距离，可调整 */
+      color: white; /* 文字颜色，可根据图片底色调整 */
+      font-size: 28px; /* 文字大小 */
+      font-weight: bold; /* 文字加粗 */
+      text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8); /* 文字阴影，增强可读性 */
+    }
+    /* 可添加多个文字层，调整位置和样式 */
+    .img-text-bottom {
+      position: absolute;
+      bottom: 50px; /* 距离图片底部的距离 */
+      right: 50px; /* 距离图片右侧的距离 */
+      color: white;
+      font-size: 20px;
+      background: rgba(0, 0, 0, 0.5); /* 半透明背景框 */
+      padding: 10px 20px;
+      border-radius: 8px;
+    }
+    
+  </style>
+</head>
+<body>
+  <div class="img-container">
+    <img src="https://i.imgs.ovh/2025/12/04/CsnOan.png" alt="土壤背景图.png" border="0"width="auto" />
+    <!-- 叠加的文字 -->
+    <div class="img-text">项目功能：</div>
+    <div class="img-text-1">智能肥力检测</div>
+    <div class="img-text-2">土壤可视化报告</div>
+    <div class="img-text-3">智能属性检测</div>
+    <div class="img-text-bottom">检测项目</div>
+  </div>
+</body>
+</html>
